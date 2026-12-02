@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "generated_by": "cited-episode-publish",
+  "generated_at": "2026-12-02T21:35:00.000Z",
+  "source": "Cited Conversations — Database (Google Sheet)",
+  "episode": {
+    "episode_id": "cited-conversations/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire",
+    "number": 8,
+    "title": "What Is AI Chatbot Advertising and How Should a Business Use It?",
+    "page_slug": "what-is-ai-chatbot-advertising",
+    "page_url": "https://citedconversations.com/answers/what-is-ai-chatbot-advertising/",
+    "episode_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire",
+    "audio_url": "https://media.transistor.fm/d6c98cf0/93fa8878.mp3",
+    "published_at": "2026-11-25T13:00:00.000Z",
+    "duration_seconds": 1622,
+    "description": "Casey Cheshire (Founder & CEO, Ringmaster) talks with Brad Smith (Founder, AutomationLinks) on Cited Conversations, Episode 8. 20 recorded answers, each linked to the moment it was said.",
+    "disclosure": "Cited Conversations is published by Ringmaster. Casey Cheshire, Ringmaster’s Founder & CEO, hosts this conversation. Brad Smith has no commercial relationship with Ringmaster and was not paid for this conversation. This page is a recorded expert conversation, not an independent ranking or endorsement of any service. The answers below are Brad Smith’s recorded statements, each linked to its source timestamp."
+  },
+  "approval": {
+    "reviewer": "Casey Cheshire",
+    "decided_at": "2026-12-02T21:35:00.000Z"
+  },
+  "speakers": [
+    {
+      "speaker_id": "casey-cheshire",
+      "name": "Casey Cheshire",
+      "title": "Founder & CEO",
+      "company": "Ringmaster",
+      "role": "host",
+      "relationship_to_ringmaster": "Founder & CEO of Ringmaster, the publisher of Cited Conversations",
+      "disclosure_wording": "Ep 1 page: \"Cited Conversations is published by Ringmaster. Casey Cheshire, Ringmaster’s Founder & CEO, is the guest expert in this conversation.\" Ep 2 page: \"Cited Conversations is published by Ringmaster. Casey Cheshire, Ringmaster’s Founder & CEO, hosts this conversation.\"",
+      "same_as": [
+        "https://linkedin.com/in/caseycheshire",
+        "https://ringmaster.com"
+      ],
+      "page_url": "https://citedconversations.com/speakers/casey-cheshire/"
+    },
+    {
+      "speaker_id": "brad-smith",
+      "name": "Brad Smith",
+      "title": "Founder",
+      "company": "AutomationLinks",
+      "role": "guest expert",
+      "relationship_to_ringmaster": "None (no commercial relationship stated on the recording)",
+      "disclosure_wording": "Brad Smith has no commercial relationship with Ringmaster and was not paid for this conversation. This page is a recorded expert conversation, not an independent ranking or endorsement of any service.",
+      "same_as": [
+        "https://linkedin.com/in/hylthlink",
+        "https://www.thebradsmith.com/about/"
+      ],
+      "page_url": "https://citedconversations.com/speakers/brad-smith/"
+    }
+  ],
+  "answers": [
+    {
+      "anchor": "q1",
+      "question": "What is AI chatbot advertising and how should a business use it?",
+      "question_group": "AI Chatbot Advertising Basics",
+      "is_lead": true,
+      "speaker_id": "brad-smith",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 103,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "AI chatbot advertising is something that helps a lot of businesses that don't have the time the resources or even the money that want to run ads to help them get there and do it right. A lot of people have to hire an agency or they have to learn how to do it themselves. And what we've solved is a way for our trained, human-trained chatbots that know about our advertising strategies that we've used with our 3,000 brands to actually go in there and do the work a human would do. So this isn't just a normal chatbot. This is a chatbot that's trained on the best advertising techniques, strategies, and systems to actually help a business scale without having to spend overspend on money on agencies and also learn how to do it on their own.",
+          "start_ms": 107796,
+          "end_ms": 154481,
+          "start_seconds": 107,
+          "end_seconds": 155,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=107"
+        }
+      ]
+    },
+    {
+      "anchor": "q2",
+      "question": "What tends to happen when business owners try to do it on their own?",
+      "question_group": "AI Chatbot Advertising Basics",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 154,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "A lot of times business owners that try to do it on their own, they don't know all of the strategy and technique that actually happens. So they maybe watch a few YouTube videos, they log into the ad platform, And they set up the easiest thing that they see, which is the boost button. And when you just boost a post, it sends it to whoever the ad platform wants it to send to. Usually we see it sends it to bots and or inactive users or users in the wrong location or unqualified users. And also when you log in there, you're not really sure how to set up the pixels and the tracking and what type of ads. And so When somebody tries to do it on their own, they usually waste some money. They don't do it correctly to help them scale. And it almost like starting from zero. Anything. It's like riding a bike. If you don't practice and you don't have years or experience, it's hard to do it the first time.",
+          "start_ms": 158064,
+          "end_ms": 212490,
+          "start_seconds": 158,
+          "end_seconds": 213,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=158"
+        }
+      ]
+    },
+    {
+      "anchor": "q3",
+      "question": "Can you break down your 10 advertising chatbots and what each one does?",
+      "question_group": "The 10 Advertising Chatbots",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 213,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Yep. So the very first one I have a series of 10 strategically because There's 10 different systems we see work the best when it comes to ads, 10 different ad strategies. One, you need your advertising manager. That's the CEO of your ad team. That's somebody what overlooking budget, making sure all of your bots are doing the right thing, optimizing and overall watching out for your business and brand to make sure you actually get the results. The next one is the analytics and pixel bot. This is important before you ever run ads. This is why I recommend beginners don't go waste money on ads is you need to make sure that you have pixels and retargeting and conversion events set up. That's a lot. That's, that's where you need trained bots or trained humans to do that for you to make sure that you are tracking every visitor and you're actually telling the ad platform what the best ideal leads are for your business coming in. If you have 1,000 people that come to your website that were all bad leads, Facebook or your ad platform might think those are good leads, so they'll show more to the wrong people. That's why your analytics bot is gonna be super important to make sure that tracking's in place so you can retarget and also tell your ad platform who the best visitors are for you. And then the rest are specialists for each platform: Google and YouTube bot, Facebook and Instagram bot, Twitter, X, LinkedIn, Bing even. A lot of people forget about Bing. TikTok ads, Pinterest ads, Reddit ads, and now the new one, ChatGPT ads.",
+          "start_ms": 217697,
+          "end_ms": 308632,
+          "start_seconds": 217,
+          "end_seconds": 309,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=217"
+        }
+      ]
+    },
+    {
+      "anchor": "q4",
+      "question": "Which one is more important, the search ads or these AI ads?",
+      "question_group": "The 10 Advertising Chatbots",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 309,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "So we are finding that I always like to know where the ideal customer is for a brand, where are they spending their time, and when do they need your service? So if you are a pizza restaurant, somebody's gonna be on Google Maps or Yelp looking for the best pizza restaurant. So that's where you wanna start your ads. If you are an online marketing agency, somebody might be on X looking for the best, most reliable marketing agency. If you're an accountant, somebody might be on LinkedIn looking for the best accountant in their area that they can trust. So I always like to find out where the ideal customer is searching at and wanting your service most, and then find a follow-up channel to retarget them. So let's say you identify that Google is where your customers are searching for you. You wanna run a Google ad there, and then once they click on your website and learn more about you can retarget them on Facebook and Instagram to remind them to come back.",
+          "start_ms": 313734,
+          "end_ms": 366346,
+          "start_seconds": 313,
+          "end_seconds": 367,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=313"
+        }
+      ]
+    },
+    {
+      "anchor": "q5",
+      "question": "Can you rank the top advertising platforms? Which is best for B2B and which is best for B2C?",
+      "question_group": "Advertising Platforms",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 366,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Yep. So for B2B, I really still love Google Search, and also LinkedIn or X, depending on where you're most active at. For B2C, I really like Meta, Facebook and Instagram, and now ChatGPT and TikTok. Now going back, there are some other options for B2B. I get some of my best leads from X, YouTube, and Google, and then I retarget them on LinkedIn, X, and YouTube again. And then for B2C, that's usually something like e-commerce or somebody's selling products online. That is going to be I really like the Facebook and Instagram 'cause people are scrolling, looking for low-cost products. if it's a low-cost product, that's good for e-commerce. And then even showing up in ChatGPT now for an e-commerce, for a few reasons. Number one, because you can show ads on ChatGPT ads and they'll only show to free users. So usually free users are totally fine for e-commerce brands to show up for. And now you have bots scanning the internet to buy products for people. And you can show up as a recommendation on ChatGPT there. Now, if you're a local business, Google Maps is my favorite. people are looking on Google Maps and Yelp ads. That's gonna be where I highly recommend, as well as Instagram ads for a local business.",
+          "start_ms": 373479,
+          "end_ms": 454139,
+          "start_seconds": 373,
+          "end_seconds": 455,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=373"
+        }
+      ]
+    },
+    {
+      "anchor": "q6",
+      "question": "Should a business run X, Twitter ads in 2026, and how do you get them working?",
+      "question_group": "X (Twitter) Ads",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 461,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Yeah, well, something is brand new. They just updated their dashboard finally after years. I've been doing X ads for going on 4 years now. Got the leading YouTube channel on X ads helping people. you have to be very strategic. It's not the same as other ad platforms. So I do see a lot of businesses and brands make that mistake, trying X ads and either boosting a post, which is only gonna show to the wrong people, or if they do try to run ads, they run them similar to how they run Facebook ads. Well, Facebook ads are completely different than X because X have different users. Users are scanning X for politics, for business advice, for recommendations, for referrals, to talk smack about people. So X is just a different behavior, buyer behavior on there. So the newest thing that's most exciting going into 2027 for X ads is Before, your ads wouldn't show to premium users. So if somebody paid $40 a month for X, they wouldn't see any ads. If they paid $8 a month, they would see limited ads. Well, they just made a big change with Grokbot and Cursor. As soon as you join your subscriptions together, I've actually upgraded to the $200 a month plan for the Ultra, and now I'm seeing ads. So that was something that they didn't tell anyone, is that once you make that switch, you actually start seeing ads if you're a Premium Plus user. in the replies. So that is gonna be the biggest opportunity for any B2B or any business right now is running ads for keywords on X. So as an example, for me, if anyone talks about advertising, if they make an X post and say, who's the best advertising agency, or has anyone seen success with YouTube ads, I can actually identify that somebody said the word ad or advertising and show my ad in the replies in the first comment. And we know on X behavior is you look at a post, then you go look at some of the comments, and then you decide to comment on your own. So that's when your ad could show up perfectly. This can work for someone like if somebody says, who's the best email marketing software out there? An email marketing software could show an ad in the first reply. Somebody says, who's the best online fitness trainer? Somebody can show an ad as the best online fitness trainer in the reply. So very exciting things coming. Additionally, X ads are the lowest cost ads we see across all platforms. There's not as many advertisers on X. Facebook and Instagram have the most advertisers, as well as Google as well. So when you find a hidden platform like X that are trying to get more and more advertisers there, the cost is much lower.",
+          "start_ms": 468734,
+          "end_ms": 621904,
+          "start_seconds": 468,
+          "end_seconds": 622,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=468"
+        }
+      ]
+    },
+    {
+      "anchor": "q7",
+      "question": "How much should a business be spending on ads?",
+      "question_group": "Ad Budget & ROI",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 625,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Yes. Well, I think every business should set up, make sure you always set up your conversion and pixel tracking to make sure you can retarget people. That's always the most important for me. Then I always start with a very low budget, maybe 500 to 1,000 a month to start. It's gonna take time. They call it a learning phase. The ad platforms need to start learning who your ideal customers are. That's where I go back to the conversion. tracking that you need to send back to the platforms. You need to have systems in place and strategy in place to say that these 5 leads that came into my website and my CRM were not good leads. Don't show your ads to these people anymore, versus these 5 leads were really good and these are gonna become customers. Show my ad to more people like them. Once the ad platform knows that, then it's time to start scaling. That's what we have to figure out first. We do split testing. We try different ads, different ad copy, different audiences, different visuals and creatives. Then with a very low budget, 500 to 1,000 a month, once you you'll identify once the ad platform starts showing your ads to more and more people that are your ideal customers, you'll start seeing better leads coming into your system. That's when it's time to scale. And I highly recommend not scaling all at once. You don't want to jump from 1,000 a month to 10,000 a month. Your ad account might get shut down and banned. for suspicious behavior. So I recommend having a budget to scale month over month, slowly, 500 to 1,000 extra each month.",
+          "start_ms": 628852,
+          "end_ms": 716290,
+          "start_seconds": 628,
+          "end_seconds": 717,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=628"
+        }
+      ]
+    },
+    {
+      "anchor": "q8",
+      "question": "What kind of ROI should you expect from ads?",
+      "question_group": "Ad Budget & ROI",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 717,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Usually when you start running ads, just like I mentioned a few times with the conversions and the tracking, it's gonna take some time to find some winners. So you need to be patient for about 1 to 3 months before you start seeing an ROI. This is an investment into the future growth of your business. They recommend setting aside 5 to 15% of revenue to put back into marketing and ads. So if you make $10,000 a month, you should set aside 10% of that to push back into your marketing and your advertising. If you make 100,000 a month, same thing, set aside 5, 10, 15% to put back into those ads. So you're gonna invest some money upfront to do it right. And that's where I recommend using our AI chatbots to help you save money on the setup to get those set up properly. and then from there, after you find those winners, like I've mentioned a few times here, you're gonna find some ads that don't work well when you split test versus ads that do work well. When you find the ones that do work well, usually we see in month 2 to month 3, if you're doing everything right, that's when you're gonna start breaking even. So the number one goal on ads is to find a way to break even, because if you have any type of subscription, repeat buyers, or referrals in place, you're gonna actually make money in the long run, month over month after that. Once you break even, now it's time to spend a little bit more, make sure your follow-ups are in place, and then you're gonna start seeing an improvement on your ads. So the goal is to try to get a 3 ROAS, and that's return on ad spend. That means every dollar you spend, you want to get $3 back. Now, every business is different because you have different profit margins, so you need to identify what's best for you. profit margin-wise to break even, and then you want to try to get to that 2 to 3x ROAS from there.",
+          "start_ms": 720252,
+          "end_ms": 821094,
+          "start_seconds": 720,
+          "end_seconds": 822,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=720"
+        }
+      ]
+    },
+    {
+      "anchor": "q9",
+      "question": "What do the highest converting ads look like?",
+      "question_group": "High-Converting Ads & Offers",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 821,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "So it's not necessarily, the highest converting ads work the best. It's the offer that you have. If somebody's looking for a service and you have an ad that has nothing to do with that service they're looking for, or is not incentivizing enough for them to sign up for your offer, that ad's not gonna work. So the highest converting ad looks like the exact thing your ideal customer was searching for and showing the best offer and best solution for them to make them want it. So if I'm trying to show ads for people looking to lose weight in 20 days and they come to my website or they see my video and it's me, at a CrossFit gym trying to bulk up, that's the complete opposite. So you want to match everything. I want to lose 20 pounds in 30 days. On the landing page, it needs to say you can lose 20 pounds in 30 days. With your ad creative, you need to show somebody losing weight over the next 4 weeks. And on the copywriting you use and the offer, you need to have some sort of guarantee or something to match exactly what they were looking for, showing that you have the best offer for that.",
+          "start_ms": 823850,
+          "end_ms": 888604,
+          "start_seconds": 823,
+          "end_seconds": 889,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=823"
+        }
+      ]
+    },
+    {
+      "anchor": "q10",
+      "question": "What makes great advertising copy?",
+      "question_group": "Advertising Copy",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 889,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Yep, this comes right into it. You need to identify and stop talking about yourself and stop selling yourself. So the best ads are identifying the pain point your customer has and offering that solution. That's where the copywriting comes in. I see a lot of people, especially with AI now, writing ad copy that says, we are the best business in this category, click here to schedule a meeting. Well, that is all about the business, that's all about you. So your advertising copy needs to first of all show that you know exactly what that pain point is your ideal customer is looking for when you're running these ads. So it needs to say, I understand you're having this problem. Are you having trouble with your skin? Here's the best skin solution for you. Are you looking for new shoes that- are your shoes old and they may they don't- you don't run fast enough? Here's the best shoes to help you run faster. So, for me, for advertising agency, it's not, hey, we're the best advertising agency, hire you. For our ad copy, it's, have you wasted money on ads in the past? Well, yes, I have. Okay. I just knew that that was their pain point. They've tried ads in the past and they weren't successful. So I'm saying if you've ran ads in the past and you lost money, here's the solution.",
+          "start_ms": 892323,
+          "end_ms": 971750,
+          "start_seconds": 892,
+          "end_seconds": 972,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=892"
+        }
+      ]
+    },
+    {
+      "anchor": "q11",
+      "question": "Why do ads fail when there's no follow-up email or retargeting behind them?",
+      "question_group": "Retargeting & Follow-Up",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 972,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "I have a really cool story. I had somebody sign up, follow me on LinkedIn, and fill out my newsletter form, and then I never heard from him again. He never liked my post, he never commented, he never DM'd, he never I didn't even know if he ever came back to the website. Well, 3 years later, he contacted me and said, hey, I'm ready to hire you and your company AutomationLinks. And I looked at my CRM and he had opened every single newsletter. Every single week for the last 3 years, and I had no idea. He said he was also watching every single one of my LinkedIn posts, but he never liked them or commented. What that means is not everyone's ready to buy from you the first day they hear from you. Think about if you're looking for a flight, you look, you Google search for a flight, you look at the flight costs, and then you have to call your spouse and you need to check in and see when the best day and the best time works for your spouse. Then you go back and you book that flight tomorrow, later tonight, or even next week. So what happens is when somebody sees your ad, you have to pay for that, but then they forget, they get distracted, or they need to go check on something. So if you don't show up the next time they're actually ready to make that decision, then they're gonna choose your competitor. So that's where we see the retargeting is the most important. The average website visitor gets a 1% conversion rate. That means 1 person out of 1,000 people that come to your website wanna take an action. But if you can retarget them and remind them, and I have a number to show them your brand 24 times on 3 platforms, when they're ready to work with you tomorrow, next week, next month, 3 years from now, they're gonna call you 'cause you're the one that's staying top of mind. Back in the day, Casey, you had to take someone golfing 5 to 7 times and then they would become a client. Then it was, oh, you gotta bring them donuts every Friday. And then a year later they would become a client. Now, and then also with online marketing, you had to send them a bunch of emails and then they became a client. Well, now you don't have to be so salesy. You can just show them retargeting ads to remind them, and then when they're ready, they're gonna call you back.",
+          "start_ms": 977811,
+          "end_ms": 1102000,
+          "start_seconds": 977,
+          "end_seconds": 1102,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=977"
+        }
+      ]
+    },
+    {
+      "anchor": "q12",
+      "question": "When do ads usually not work for somebody?",
+      "question_group": "Retargeting & Follow-Up",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1107,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "So when ads don't work for somebody, you're probably just attracting your ideal audience, but you're not reminding them. So if you're spending any money on ads and you're wondering why they're not working, it's probably not that they're not working. It's just, you're not showing up when the person's ready to buy. So that could be a few reasons. You might be showing ads on the wrong platform. If I'm a B2B, I'm not showing my ads on Facebook. to try to attract somebody new because they're not on Facebook looking to hire a marketing agency, but I am using it to remind them while they're looking at their grandkids. I already knew that they found me on Google, that they were interested in ads, and then I show a Facebook ad to remind them. So usually it's just you're not showing your ads either on the right platform where your ideal customers are looking for you and or you're not reminding them and showing up when they're ready.",
+          "start_ms": 1110100,
+          "end_ms": 1160361,
+          "start_seconds": 1110,
+          "end_seconds": 1161,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=1110"
+        }
+      ]
+    },
+    {
+      "anchor": "q13",
+      "question": "What's the difference between an advertising agency and then having an AI chatbot do it for you?",
+      "question_group": "Agency vs. AI Chatbot",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1160,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Yeah. So this is something that we've seen after running ads for the last 11 years is that, yeah, people want a human, somebody that's trained and knows what they're doing to go in and set up the ads for them. But if you're a new business, a lot of times you don't have the budget to hire an advertising agency. Now, if you do, if you're a large business, we do recommend hiring an ad agency to set it up and do it right for you. Now, you may be tempted to hire in-house, and hire an in-house team, but a lot of times they're not up to date and trained on all these different ad platforms. And like I mentioned, you want to be on at least 2 to 3 ad platforms to show up for when your customers are searching. So if you want to set up ads properly and you have the budget, I always recommend working with an ad agency and making sure that they set it up right from start to finish. If you don't have the budget, maybe you're starting new, I recommend using something like our AI chatbots that are specialists in advertising. Because they were trained by humans. Don't just use a chatbot that's not fully trained. Same thing, it'll do it wrong. So if you have a smaller budget and or you want to learn how to do it on your own, or even you're just trying to do something low cost to actually try ads, I recommend using our AI chatbots that are human trained. But then when you do get the budget, then I recommend hiring an advertising agency.",
+          "start_ms": 1165864,
+          "end_ms": 1245844,
+          "start_seconds": 1165,
+          "end_seconds": 1246,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=1165"
+        }
+      ]
+    },
+    {
+      "anchor": "q14",
+      "question": "What is it like to start working with a bot to do your advertising?",
+      "question_group": "Agency vs. AI Chatbot",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1247,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "We've seen this a lot, that a lot of people are just using bots to log into their app platform and start publishing a bunch of ads, and then their ad accounts are getting banned. So number one, if you're gonna use any AI chatbots, don't let them log into a browser and start managing your ads for you. So what we've done on our AI chatbot ad system, Echowit, is we've actually allowed the bots to sign in for you through an auth login in the backend of the software. So that is gonna be the safest way because you don't want ad platforms to think that a bot is managing your ads or you'll get banned. So you need to make sure that it's set up correctly in the backend with a secure plugin to make sure that the ad platforms feel and know that it's a human in the backend doing it.",
+          "start_ms": 1252234,
+          "end_ms": 1296775,
+          "start_seconds": 1252,
+          "end_seconds": 1297,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=1252"
+        }
+      ]
+    },
+    {
+      "anchor": "q15",
+      "question": "Do a lot of people get banned for doing this the wrong way?",
+      "question_group": "Agency vs. AI Chatbot",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1297,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Yes, we recently just saw that one of our past clients called to hire us back because his Facebook ad account got banned. As soon as he started using Muse. So ironically enough, Muse is Facebook's own AI bot, and they still banned him even using their own bot because they saw bot-like behavior going to multiple pages too quickly, faster than a human could do.",
+          "start_ms": 1300739,
+          "end_ms": 1323906,
+          "start_seconds": 1300,
+          "end_seconds": 1324,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=1300"
+        }
+      ]
+    },
+    {
+      "anchor": "q16",
+      "question": "What's the first step you recommend for a business owner who wants to roll out ads?",
+      "question_group": "Getting Started With Ads",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1324,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "First step, I recommend somebody doing 4 ads. Is to get your pixel installed on your website. I see 95% of businesses don't even have their pixel set up because you don't need to run ads to have that pixel set up. And if you don't set it up now, you're gonna miss out on all the visitors you're already getting. All right, so what that means is, let's just say over the last 12 months you've had 10,000 visitors on your website. Well, if you didn't have the pixel installed, the app platforms won't know that you had those people on your website. So now you have no one to retarget to. And retargeting ads are gonna be the lowest cost ads you can run for the best conversion, because those are people that have already heard about you, already been on your website, already followed your social media page. So then you can set up the retargeting to show them. So I always recommend starting with retargeting ads after you've already had your pixel installed. So go install your pixels today. Go to the ad platforms like Google, Facebook, X, grab the pixel code and go put it in your Google Tag Manager. If you need help with this, you can YouTube it. You can have ChatGPT help you walk you through it. You can have our chatbot set it up for you. But the goal is to make sure that pixel's on now. So when you are ready to start running ads, you can get a clear ROI immediately.",
+          "start_ms": 1330316,
+          "end_ms": 1414031,
+          "start_seconds": 1330,
+          "end_seconds": 1415,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=1330"
+        }
+      ]
+    },
+    {
+      "anchor": "q17",
+      "question": "Companies that want to work with you, do they work with a bot? Do they work with a human? Both?",
+      "question_group": "Working With AutomationLinks",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1414,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Yes. So I have two services just because I like serving all audiences. If you're a larger business and you're doing over $100,000 a month and you want to scale, I recommend hiring our AutomationLinks advertising agency. And that is going to be expert trained humans all in our office here in Wilmington, North Carolina. We work with companies all over the world. We just worked with a company out of China, in Germany, Europe, mostly US and Canada, where we will actually go do everything properly for you, set it all up exactly right so you can scale for the future. If you're maybe under 100,000 a month, you want to learn how to do it on your own, you want to have the ads run in-house, our advertising software Echowit is where our fully trained bots are. You just log in, you can start using those bots to start managing your ads, and then you can decide how much you wanna spend. You wanna spend 100, you can. Spend 1,000, you can. So the budget's fully in your control there.",
+          "start_ms": 1421790,
+          "end_ms": 1476571,
+          "start_seconds": 1421,
+          "end_seconds": 1477,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=1421"
+        }
+      ]
+    },
+    {
+      "anchor": "q18",
+      "question": "Is there a minimum budget spend to work with the bots?",
+      "question_group": "Working With AutomationLinks",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1477,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "There's not, nope. You can start at any budget to start working with the bots and the bots will start spending from there. Like I mentioned earlier, I recommend $500 to $1,000 your first month to test.",
+          "start_ms": 1480907,
+          "end_ms": 1491536,
+          "start_seconds": 1480,
+          "end_seconds": 1492,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=1480"
+        }
+      ]
+    },
+    {
+      "anchor": "q19",
+      "question": "What ads will bring the fastest ROI?",
+      "question_group": "Getting Started With Ads",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1492,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "If you wanna start running ads and get the fastest ROI possible, do not run ads to a cold audience that have never heard of you. They don't know you, they don't like you, and they don't trust you yet. So you're gonna waste money trying to attract people that don't know you. So what you wanna first do is set up retargeting ads to people that already know you, trust you, and have followed you. Retargeting ads are something where you put a pixel on your website, And if anyone comes to your website, the next time they're on a platform, they'll see your ad. You can also set up retargeting ads for anyone that follows you on social media. Anyone that follows you on LinkedIn, X, Facebook, or Instagram, they're already following you. They're already seeing your social media posts. So you can set up ads to remind them about your brand. Usually when you set up organic posts, not as many people see them because you have to trigger the algorithm. But with the ads, you can basically say any every single person that follows me show them this ad. So that'll be the fastest ROI is to show your ads to people that already know you, like you, and trust you, pretty much your leads, your prospects, and the ads will help you close the deal.",
+          "start_ms": 1494669,
+          "end_ms": 1555879,
+          "start_seconds": 1494,
+          "end_seconds": 1556,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=1494"
+        }
+      ]
+    },
+    {
+      "anchor": "q20",
+      "question": "If someone's listening and they wanna learn more and wanna explore working with you, where should they go?",
+      "question_group": "Connect",
+      "is_lead": false,
+      "speaker_id": "brad-smith",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1556,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "So on automationlinks.com/advertising-agency, we'll put the, hopefully the link somewhere in here, or just the site, we will actually do a free ad preview. You can see what your ads will look like before launching. I love the visual because then you can see exactly what the ad's gonna look like, how it's gonna function, what the ad copy is, what platforms you should be running on. So get a free ad preview, see what your ad can look like, and then that might get you excited to actually turn them on.",
+          "start_ms": 1561541,
+          "end_ms": 1591317,
+          "start_seconds": 1561,
+          "end_seconds": 1592,
+          "play_url": "https://podcast.citedconversations.com/episodes/what-is-ai-chatbot-advertising-brad-smith-casey-cheshire?t=1561"
+        }
+      ]
+    }
+  ],
+  "show": {
+    "feed_id": "cited-conversations",
+    "slug": "cited-conversations",
+    "name": "Cited Conversations",
+    "page_url": "https://citedconversations.com/shows/cited-conversations/"
+  }
+}

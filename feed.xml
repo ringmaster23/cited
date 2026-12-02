@@ -8,8 +8,16 @@
     <copyright>Cited Conversations / Ringmaster</copyright>
     <atom:link href="https://citedconversations.com/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://citedconversations.com/sitemap.xml" rel="related" type="application/xml" title="Sitemap index"/>
-    <lastBuildDate>Fri, 20 Nov 2026 22:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:35:00 +0000</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
+
+    <item>
+      <title>What Is AI Chatbot Advertising and How Should a Business Use It?</title>
+      <link>https://citedconversations.com/answers/what-is-ai-chatbot-advertising/</link>
+      <description>Casey Cheshire (Founder &amp; CEO, Ringmaster) talks with Brad Smith (Founder, AutomationLinks) on Cited Conversations, Episode 8. 20 recorded answers, each linked to the moment it was said. Source: Episode 008.</description>
+      <pubDate>Wed, 25 Nov 2026 13:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://citedconversations.com/answers/what-is-ai-chatbot-advertising/</guid>
+    </item>
 
     <item>
       <title>What Is an Omni Agent, and How Can Business Owners Use It to Adopt AI?</title>

@@ -33,8 +33,8 @@
    "file": "answers/how-do-you-turn-ceo-interviews-into-ai-content/index.html"
   },
   "/answers/": {
-   "lastmod": "2026-11-20T22:59:00+00:00",
-   "hash": "c891a97a",
+   "lastmod": "2026-12-02T21:35:00+00:00",
+   "hash": "afec534d",
    "file": "answers/index.html"
   },
   "/answers/service-to-convert-podcasts-into-ai-optimized-content/": {
@@ -47,6 +47,11 @@
    "hash": "9f40810f",
    "file": "answers/the-power-of-emotion-in-marketing-building-brand-trust-kate-wood-episode-71/index.html"
   },
+  "/answers/what-is-ai-chatbot-advertising/": {
+   "lastmod": "2026-12-02T21:35:00+00:00",
+   "hash": "90627326",
+   "file": "answers/what-is-ai-chatbot-advertising/index.html"
+  },
   "/answers/what-is-an-omni-agent-and-how-can-business-owners-use-it-to-adopt-ai/": {
    "lastmod": "2026-11-20T20:38:00+00:00",
    "hash": "7485274d",
@@ -54,7 +59,7 @@
   },
   "/changelog/": {
    "lastmod": "2026-10-09",
-   "hash": "6940c516",
+   "hash": "add53cf3",
    "file": "changelog/index.html"
   },
   "/citation/": {
@@ -68,8 +73,8 @@
    "file": "editorial/index.html"
   },
   "/episodes/": {
-   "lastmod": "2026-11-20T20:38:00+00:00",
-   "hash": "f0654244",
+   "lastmod": "2026-12-02T21:35:00+00:00",
+   "hash": "036719a5",
    "file": "episodes/index.html"
   },
   "/faq/": {
@@ -83,8 +88,8 @@
    "file": "for-humans/index.html"
   },
   "/": {
-   "lastmod": "2026-11-20T20:38:00+00:00",
-   "hash": "5dfb4cc0",
+   "lastmod": "2026-12-02T21:35:00+00:00",
+   "hash": "5e51a18d",
    "file": "index.html"
   },
   "/methodology/": {
@@ -103,8 +108,8 @@
    "file": "schema/index.html"
   },
   "/shows/cited-conversations/": {
-   "lastmod": "2026-11-20T20:38:00+00:00",
-   "hash": "e3eaf31e",
+   "lastmod": "2026-12-02T21:35:00+00:00",
+   "hash": "87dd7145",
    "file": "shows/cited-conversations/index.html"
   },
   "/shows/connect-to-market/": {
@@ -113,8 +118,8 @@
    "file": "shows/connect-to-market/index.html"
   },
   "/shows/": {
-   "lastmod": "2026-11-20T20:38:00+00:00",
-   "hash": "5a721297",
+   "lastmod": "2026-12-02T21:35:00+00:00",
+   "hash": "81220e3d",
    "file": "shows/index.html"
   },
   "/speakers/aaron-white/": {
@@ -127,9 +132,14 @@
    "hash": "95660627",
    "file": "speakers/adam-needles/index.html"
   },
+  "/speakers/brad-smith/": {
+   "lastmod": "2026-12-02T21:35:00+00:00",
+   "hash": "bfe12e2b",
+   "file": "speakers/brad-smith/index.html"
+  },
   "/speakers/casey-cheshire/": {
-   "lastmod": "2026-11-20T22:59:00+00:00",
-   "hash": "ddb66db4",
+   "lastmod": "2026-12-02T21:35:00+00:00",
+   "hash": "b40eafd5",
    "file": "speakers/casey-cheshire/index.html"
   },
   "/speakers/dave-rubinstein/": {
@@ -143,8 +153,8 @@
    "file": "speakers/erik-schulz/index.html"
   },
   "/speakers/": {
-   "lastmod": "2026-11-20T20:38:00+00:00",
-   "hash": "2ffc8a3a",
+   "lastmod": "2026-12-02T21:35:00+00:00",
+   "hash": "aec33ebd",
    "file": "speakers/index.html"
   },
   "/speakers/kate-wood/": {
