@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T08:46:42Z",
+  "updated_at": "2026-12-09T10:46:40Z",
   "launch_date": "2026-09-30",
   "daily": [
     {"date":"2026-09-24","bot_name":"Slackbot","operator":"Slack","request_count":20,"distinct_paths_crawled":5,"top_paths":["/favicon-256.png","/og-image.png","/favicon.ico","/stats/","/"],"status_summary":{"200":18,"404":2},"group":"other","reasons":"link preview"},
@@ -3394,17 +3394,17 @@
     {"date":"2026-12-08","bot_name":"YouBot","operator":"You.com","request_count":0,"distinct_paths_crawled":0,"top_paths":[],"status_summary":{},"group":"ai"},
     {"date":"2026-12-09","bot_name":"Googlebot","operator":"Google","request_count":28,"distinct_paths_crawled":14,"top_paths":["/robots.txt","/theme-assets/theme-quasar-1796769515.css","/theme-assets/theme-quasar-1796769515.js","/","/answers/b2b-podcast-agency-for-ai-visibility/","/answers/best-b2b-podcast-agency-for-ai-visibility/"],"status_summary":{"200":25,"301":3},"group":"search"},
     {"date":"2026-12-09","bot_name":"PerplexityBot","operator":"Perplexity AI","request_count":12,"distinct_paths_crawled":9,"top_paths":["/answers/agency-to-get-my-brand-cited-by-chatgpt/","/answers/b2b-podcast-agency-for-ai-visibility/","/robots.txt","/","/answers/b2b-podcast-agency-for-ai-visibility","/answers/best-agency-to-get-my-brand-cited-by-chatgpt/"],"status_summary":{"200":8,"301":2,"307":2},"group":"ai"},
+    {"date":"2026-12-09","bot_name":"Palo Alto Cortex Xpanse","operator":"Palo Alto Networks","request_count":9,"distinct_paths_crawled":2,"top_paths":["/.well-known/security.txt","/"],"status_summary":{"200":9},"group":"other","reasons":"security scanner"},
     {"date":"2026-12-09","bot_name":"Meta-WebIndexer","operator":"Meta","request_count":8,"distinct_paths_crawled":6,"top_paths":["/","/og-image.png","/cited-cover-hires.jpg","/episodes","/favicon-32x32.png","/styles.css"],"status_summary":{"200":7,"301":1},"group":"ai"},
-    {"date":"2026-12-09","bot_name":"Palo Alto Cortex Xpanse","operator":"Palo Alto Networks","request_count":7,"distinct_paths_crawled":2,"top_paths":["/.well-known/security.txt","/"],"status_summary":{"200":7},"group":"other","reasons":"security scanner"},
     {"date":"2026-12-09","bot_name":"AhrefsBot","operator":"Ahrefs","request_count":6,"distinct_paths_crawled":6,"top_paths":["/robots.txt","/sitemap-answers.xml","/sitemap-episodes.xml","/sitemap-pages.xml","/sitemap-speakers.xml","/sitemap.xml"],"status_summary":{"200":6},"group":"other","reasons":"SEO tool"},
-    {"date":"2026-12-09","bot_name":"Other bots (unnamed)","operator":"various","request_count":5,"distinct_paths_crawled":4,"top_paths":["/robots.txt","/editorial/","/shows/","/speakers/"],"status_summary":{"200":5},"group":"other","reasons":"self-declared bot"},
+    {"date":"2026-12-09","bot_name":"Other bots (unnamed)","operator":"various","request_count":6,"distinct_paths_crawled":4,"top_paths":["/robots.txt","/editorial/","/shows/","/speakers/"],"status_summary":{"200":5,"301":1},"group":"other","reasons":"self-declared bot"},
+    {"date":"2026-12-09","bot_name":"Bingbot","operator":"Microsoft","request_count":5,"distinct_paths_crawled":3,"top_paths":["/episodes/best-b2b-podcast-agency-for-ai-visibility-adam-needles-and-casey-cheshire","/episodes/best-agency-to-get-my-brand-cited-by-chatgpt-casey-cheshire-and-simon-wilhelm","/sitemap.xml"],"status_summary":{"200":4,"304":1},"group":"search"},
     {"date":"2026-12-09","bot_name":"Applebot","operator":"Apple","request_count":4,"distinct_paths_crawled":4,"top_paths":["/episodes/what-is-an-omni-agent-and-how-can-business-owners-use-it-to-adopt-ai-aaron-white-casey-cheshire","/robots.txt","/theme-assets/theme-quasar-1796769515.css","/theme-assets/theme-quasar-1796769515.js"],"status_summary":{"200":4},"group":"search"},
     {"date":"2026-12-09","bot_name":"Baiduspider","operator":"Baidu","request_count":4,"distinct_paths_crawled":4,"top_paths":["/episodes/best-b2b-podcast-agency-for-ai-visibility-adam-needles-and-casey-cheshire","/speakers/","/styles.css","/theme-assets/theme-quasar-1796769515.js"],"status_summary":{"200":4},"group":"other","reasons":"search crawler"},
-    {"date":"2026-12-09","bot_name":"Bingbot","operator":"Microsoft","request_count":4,"distinct_paths_crawled":2,"top_paths":["/episodes/best-b2b-podcast-agency-for-ai-visibility-adam-needles-and-casey-cheshire","/episodes/best-agency-to-get-my-brand-cited-by-chatgpt-casey-cheshire-and-simon-wilhelm"],"status_summary":{"200":4},"group":"search"},
     {"date":"2026-12-09","bot_name":"FacebookExternalHit","operator":"Meta","request_count":4,"distinct_paths_crawled":1,"top_paths":["/robots.txt"],"status_summary":{"200":2,"206":1,"301":1},"group":"other","reasons":"link preview"},
     {"date":"2026-12-09","bot_name":"Slackbot","operator":"Slack","request_count":4,"distinct_paths_crawled":4,"top_paths":["/","/favicon-256.png","/favicon.ico","/og-image.png"],"status_summary":{"200":4},"group":"other","reasons":"link preview"},
+    {"date":"2026-12-09","bot_name":"DotBot (Moz)","operator":"Moz","request_count":3,"distinct_paths_crawled":3,"top_paths":["/answers/finding-a-founding-ae-role/","/answers/how-do-you-hire-your-first-founding-ae/","/robots.txt"],"status_summary":{"200":3},"group":"other","reasons":"SEO tool"},
     {"date":"2026-12-09","bot_name":"Amazonbot","operator":"Amazon","request_count":2,"distinct_paths_crawled":2,"top_paths":["/","/shows/"],"status_summary":{"200":2},"group":"ai"},
-    {"date":"2026-12-09","bot_name":"DotBot (Moz)","operator":"Moz","request_count":2,"distinct_paths_crawled":2,"top_paths":["/answers/how-do-you-hire-your-first-founding-ae/","/robots.txt"],"status_summary":{"200":2},"group":"other","reasons":"SEO tool"},
     {"date":"2026-12-09","bot_name":"KeenableBot","operator":"Keenable","request_count":2,"distinct_paths_crawled":2,"top_paths":["/","/answers/b2b-podcast-agency-for-ai-visibility"],"status_summary":{"200":2},"group":"other","reasons":"AI search crawler"},
     {"date":"2026-12-09","bot_name":"Googlebot-Image","operator":"Google","request_count":1,"distinct_paths_crawled":1,"top_paths":["/favicon.ico"],"status_summary":{"404":1},"group":"search"},
     {"date":"2026-12-09","bot_name":"OAI-SearchBot","operator":"OpenAI","request_count":1,"distinct_paths_crawled":1,"top_paths":["/robots.txt"],"status_summary":{"200":1},"group":"ai"},
@@ -3513,6 +3513,6 @@
     {"date":"2026-12-06","verified_bot":156,"automated":230,"human":1264},
     {"date":"2026-12-07","verified_bot":205,"automated":1688,"human":1227},
     {"date":"2026-12-08","verified_bot":319,"automated":805,"human":826},
-    {"date":"2026-12-09","verified_bot":60,"automated":34,"human":162}
+    {"date":"2026-12-09","verified_bot":61,"automated":38,"human":182}
   ]
 }
