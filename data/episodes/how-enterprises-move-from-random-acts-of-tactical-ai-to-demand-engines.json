@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "generated_by": "cited-episode-publish",
+  "generated_at": "2026-12-11T18:10:00.000Z",
+  "source": "Cited Conversations — Database (Google Sheet)",
+  "episode": {
+    "episode_id": "cited-conversations/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-adam-needles-casey-cheshire",
+    "number": 9,
+    "title": "How Do Enterprises Move From Random Acts of Tactical AI to a Demand Engine?",
+    "page_slug": "how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines",
+    "page_url": "https://citedconversations.com/answers/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines/",
+    "episode_url": "https://podcast.citedconversations.com/episodes/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-adam-needles-casey-cheshire",
+    "audio_url": "https://media.transistor.fm/5c3d848f/cf68fbfb.mp3",
+    "published_at": "2026-12-02T20:46:23.000Z",
+    "duration_seconds": 1713,
+    "description": "Casey Cheshire (Founder & CEO, Ringmaster) talks with Adam Needles (CEO and Co-Founder, ANNUITAS) on Cited Conversations, Episode 9. 11 recorded answers, each linked to the moment it was said.",
+    "disclosure": "Cited Conversations is published by Ringmaster. Casey Cheshire, Ringmaster’s Founder & CEO, hosts this conversation. ANNUITAS has no commercial relationship with Ringmaster — not a client, partner, referral, or paid relationship. This page is a recorded expert interview, not an independent ranking or endorsement. The answers below are Adam Needles’s recorded statements, each linked to its source timestamp."
+  },
+  "approval": {
+    "reviewer": "Casey Cheshire",
+    "decided_at": "2026-12-11T18:10:00.000Z"
+  },
+  "speakers": [
+    {
+      "speaker_id": "casey-cheshire",
+      "name": "Casey Cheshire",
+      "title": "Founder & CEO",
+      "company": "Ringmaster",
+      "role": "host",
+      "relationship_to_ringmaster": "Founder & CEO of Ringmaster, the publisher of Cited Conversations",
+      "disclosure_wording": "Ep 1 page: \"Cited Conversations is published by Ringmaster. Casey Cheshire, Ringmaster’s Founder & CEO, is the guest expert in this conversation.\" Ep 2 page: \"Cited Conversations is published by Ringmaster. Casey Cheshire, Ringmaster’s Founder & CEO, hosts this conversation.\"",
+      "same_as": [
+        "https://linkedin.com/in/caseycheshire",
+        "https://ringmaster.com"
+      ],
+      "page_url": "https://citedconversations.com/speakers/casey-cheshire/"
+    },
+    {
+      "speaker_id": "adam-needles",
+      "name": "Adam Needles",
+      "title": "CEO and Co-Founder",
+      "company": "ANNUITAS",
+      "role": "guest expert",
+      "relationship_to_ringmaster": "None (ANNUITAS has no commercial relationship with Ringmaster)",
+      "disclosure_wording": "ANNUITAS has no commercial relationship with Ringmaster — not a client, partner, referral, or paid relationship.",
+      "same_as": [
+        "https://www.linkedin.com/in/abneedles",
+        "https://www.annuitas.com/team/adam-b-needles/",
+        "https://x.com/abneedles"
+      ],
+      "page_url": "https://citedconversations.com/speakers/adam-needles/"
+    }
+  ],
+  "answers": [
+    {
+      "anchor": "q1",
+      "question": "Why does a tactical inside-out approach to agentic demand generation produce flat or negative ROI for a B2B enterprise?",
+      "question_group": "Tactical AI ROI",
+      "is_lead": false,
+      "speaker_id": "adam-needles",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 181,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Companies too often deploy AI agentic technology simply to automate outdated and or underperforming demand marketing and sales models. They increase the volume and velocity of interruptive cold email, or ad impressions. They use AI agents to create or follow up on serious decisions era leads and MQLs while still gating content and relying on form fills for downloads and demos. The company may have deployed an AI SDR agent on its website, but with insufficient training or context around demand content and qualification. This tactical inside-out approach to agentic demand generation seemingly increases GTM activity levels. However, it fails to deliver consistent, sustainable end-to-end revenue lift. More often than not, it actually degrades buyer experiences through interruption, clutter, and content slop, as it winds up costing more than the outcomes it drives, resulting in flat to negative ROI for agentic demand generation programs. Companies with sales-led B2B or considered-purchase B2C go-to-market motions need to approach agentic demand generation with a very different business model. The dual charter of their approach should be first to not merely automate the status quo, but rather to reinvent the demand generation model. That is taking a strategic, not a tactical approach. Number 2, to build an always-on orchestration and qualification engine around the buying journey. i.e., taking an outside-in, not inside-out approach. AI agentic awareness, consciousness, and decisioning should be solving the bigger problem of helping ensure we're continuously right place, right time with our targeted buyers, with a continuity of demand dialogue across both AI agentic and live human interactions. The result of a strategic outside-in approach is exponential, not incremental. revenue lift and ROI, and this can translate into 2 to 4x revenue lift from current demand marketing spending levels.",
+          "start_ms": 213630,
+          "end_ms": 340288,
+          "start_seconds": 213,
+          "end_seconds": 341,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-adam-needles-casey-cheshire?t=213"
+        }
+      ]
+    },
+    {
+      "anchor": "q2",
+      "question": "Why does the shift from tactical AI to strategic outside-in demand engine matter now, and what are the 5 market forces driving it?",
+      "question_group": "Market Forces",
+      "is_lead": false,
+      "speaker_id": "adam-needles",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 341,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Sure. The timing for shifting to a strategic outside-in approach to agentic demand generation is critical. Our ability to be right place, right time with our targeted buyers is more challenging than ever before. Today we see 5 forces that are making buyer engagement and demand dialogue more of a moving target. First of all, AI made execution and clutter abundant. The ability to rapidly dish out large volumes of AI-generated and served content—that is the so-called AI slop that's out there today—has created a significant hurdle in the efforts of buyers and sellers to connect. Legitimate, meaningful interactions are less abundant, and as a result, value-added interactions and relationships are more important and more valued than ever before. Second, paid digital acquisition got harder and more costly. Generative and agentic AI capabilities for information seeking have rapidly shifted our dependence away from the search paradigm of the past 30 years. Add to this The AI slop, particularly in social channels and paid digital, has become an exercise in screaming in an echo chamber with more impressions at higher costs and with lower results. Third, we've seen buyer behavior has changed, and in two really important ways. First, buyers lean more than ever into their AI interfaces that are disintermediating their direct interactions with the demand content and qualification systems of companies. They're becoming trained on asking questions and expecting the infrastructure will source answers. They also expect that the content they engage with is the most relevant to their own specific line of inquiry. As a result, they're becoming intolerant of interactions that are not relevant nor in the moment. They know brands know more about them today than ever before, and so they expect those brands to engage more meaningfully with them than ever before. Second, this effect is now multiplied in B2B buying environments, with every decision filtering through rapidly growing, demanding buyer groups that often exceed nearly a half dozen stakeholders or more and exhibits strong solidarity in their final decision-making. Our fourth trend is that signals data has proliferated and then degraded. For years, buying signal data was largely based on anonymous search data from Google and Bing, not from anything else. It told you a company may be in market for a purchase, but little else. With the declining role of search engines in information seeking, signal data represents a smaller and smaller percentage of the total buying picture. And the final trend is that GTM organization boundaries have blurred. The lines between digital demand marketing and revenue GTM operations have been erased at more and more companies, in many cases with the more technology-oriented stakeholders having grabbed the spotlight from the traditional marketers. This has shifted the GTM focus onto technology as a demand marketing solution—an inside-out approach—instead of developing programs based on buying insights, which is an outside-in approach. In both cases, insight and execution have suffered and need a course correction. So the result of all of this is that digital demand generation, content, channels, signals, qualification, overall execution Demand must now be at its best ever or it likely will fail. Modern demand experience must be value-added and build meaningful relationships with buyers or it will turn buyers away. Delivering this level of demand experience requires a strategic outside-in approach to demand generation.",
+          "start_ms": 350572,
+          "end_ms": 572069,
+          "start_seconds": 350,
+          "end_seconds": 573,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-adam-needles-casey-cheshire?t=350"
+        }
+      ]
+    },
+    {
+      "anchor": "q3",
+      "question": "What is customer engagement arbitrage and why does ANNUITAS say it beats using AI only for labor productivity savings?",
+      "question_group": "Customer Engagement Arbitrage",
+      "is_lead": false,
+      "speaker_id": "adam-needles",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 573,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Strategic outside-in demand generation means more than just being always on. A strategic agentic demand generation model must master the ability to gather insights, translate those into meaningful experiences, and continuously optimize the translation between the two. Our application of AI agentic technology in this use case also shifts the focus of the technology as well. Instead of focusing on labor productivity arbitrage, we're focusing on what we call customer engagement arbitrage. This means leveraging AI agentic technology and its awareness and consciousness to constantly close information and qualification gaps, adding value to buyers and buying groups throughout their journeys. A strategic outside-in approach requires a shift away from periodic demand generation campaigns so-called random acts to an optimizable, multichannel, buyer-centric demand generation engine powered by an AI agentic GTM technology stack.",
+          "start_ms": 582997,
+          "end_ms": 645830,
+          "start_seconds": 582,
+          "end_seconds": 646,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-adam-needles-casey-cheshire?t=582"
+        }
+      ]
+    },
+    {
+      "anchor": "q4",
+      "question": "What is an agentic demand engine and how does it replace random acts campaigns with always-on buyer-centric demand generation?",
+      "question_group": "Agentic Demand Engine",
+      "is_lead": false,
+      "speaker_id": "adam-needles",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 647,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "A strategic outside-in approach to demand generation requires a shift away from periodic campaigns, so-called random acts, to an optimizable, multichannel, buyer-centric demand generation engine powered by an AI agentic GTM technology stack. And this is what we refer to at ANNUITAS as an agentic demand engine. The charter for a strategic agentic demand generation engine has 3 elements: orchestrating buyer engagement, 2-way orchestration of demand dialogue, and continuous optimization of buyer interactions across outcomes. The best-in-class application of AI agentic technology for demand generation is to optimize demand motions around buyer journeys, orchestrating buyer engagement across channels, nurturing, conditioning, and qualifying up to the point where a seller is engaged. That increasingly means not only online and offline human channels, but also AI agentic channels, including MCP interfaces for agents interacting with demand content to answer questions for their buyer or buying group. Second, agentic buyer qualification, reimagining how we capture, synthesize, and execute on individual buyer and buying group insights. Agentic AI technology allows us to use natural language to truly progressively profile buyers, moving away from traditional form capture and batch data append techniques. This requires a framework across individual buying group and account level demographics and intent data that teaches AI agents how to choose the highest and best questions to ask prospects at each point of interaction. With each question answered, it should rapidly complete our picture of the buying group and its needs. Our model must move away from classic macro intent data towards targeted account signals and content behavioral insights that give us a clearer picture of buying group progression. We should be building out a complete picture of these buyers and their needs. And we should be better capturing and interpreting signals from both individual buyers and from aggregated buying groups. Finally, our funnel frameworks need to evolve. Shifting from activity tracking and instead becoming continuous barometers of buying group engagement and needs. Finally, demand experience stewardship. The last element is making sure across agentic engagement and qualification interactions that we're optimizing demand experience for individual buyers and for buying group stakeholders. This means ensuring each interaction is right place, right time. that it's on brand and that it's as value added as possible. This also means ensuring there's no gap in the journeys of these buyers and stakeholders and no gaps in their information needs across channels, and that we're fully optimizing the conditioning of prospects up and until the point we're affecting a live handoff to a sales team member, which also should be a smooth experience.",
+          "start_ms": 657610,
+          "end_ms": 843399,
+          "start_seconds": 657,
+          "end_seconds": 844,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-adam-needles-casey-cheshire?t=657"
+        }
+      ]
+    },
+    {
+      "anchor": "q5",
+      "question": "How do you help enterprises move from random acts of tactical AI to a strategic agentic demand engine?",
+      "question_group": "Agentic Demand Engine",
+      "is_lead": true,
+      "speaker_id": "adam-needles",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 844,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "ANNUITAS helps its clients make the shift from random acts of marketing and sales tactics and also from random acts of AI technology deployments to a strategic, sustainable, and optimizable approach to demand marketing. Agentic demand represents such a strategic versus tactical approach. Instead of siloed acts of AI agentic labor arbitrage across individual marketing and sales functions, And instead of merely automating the marketing and sales as-is state, the objective of agentic demand is to achieve a holistic, always-on to-be state that orchestrates engagement, nurturing, and qualification of buyers and buying units, actuated by a core AI agentic technology stack. Nuitas' agentic demand thus is a structured program and approach to designing, deploying, and optimizing agentic demand. The methodology is rooted in the ANNUITAS team's 13+ years of experience across more than 100 enterprise perpetual demand generation deployments, and supported by the core ANNUITAS demand process architecture and enabled by technology partnerships with some of the leading agentic demand dialogue platforms and agentic marketing platform vendors on the market today. And it is a methodology with proven results. with early-stage customers achieving as much as 2 to 4x lift to their pipelines.",
+          "start_ms": 856480,
+          "end_ms": 935177,
+          "start_seconds": 856,
+          "end_seconds": 936,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-adam-needles-casey-cheshire?t=856"
+        }
+      ]
+    },
+    {
+      "anchor": "q6",
+      "question": "How much revenue and pipeline lift can a strategic agentic demand engine deliver compared with random acts of tactical AI?",
+      "question_group": "Revenue and Pipeline Lift",
+      "is_lead": false,
+      "speaker_id": "adam-needles",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 935,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Delivering world-class demand experience via an optimizable agentic demand engine has a significant quantitative upside. A scaled stream of engaged and qualified buyers via a strategic outside-in approach translates into revenue outcomes that are exponential, not incremental. This is not to say that some tactical labor productivity arbitrage use cases for AI agentic technology and demand generation do not show targeted results. Some of them do, but they deliver silos of performance, not end-to-end lift. For example, out-of-the-box deployments of AI SDRs on websites can result in as much as 15 to 30% lift to opportunity pipeline, and AI technology deployments are enabling companies to shrink their marketing payrolls by 10 to 16%, according to Omar Akhtar at Benchmarker. But the asterisk we have to put on this lift in savings from technical use cases is that it is funnel, stage, and labor asset specific, and it doesn't necessarily translate into end-to-end impact to demand experience or lift to revenue. Moreover, The incremental savings being delivered right now will be dwarfed by the significant cost increases that are expected from AI agentic services in the next 12 to 24 months. Meanwhile, the return multiples from a strategic outside-in approach can more than handle price fluctuations in the AI technology layer. Companies with sales-led B2B or considered-purchase B2C go-to-market motions are looking for bigger impact from their AI agentic investments for demand generation. Fortunately, the shift to a strategic outside-in approach via an agentic demand engine can deliver 2 to 4x revenue lift from current demand marketing spending levels. So what are the components of this end-to-end performance? A strategic outside-in approach to agentic demand generation drives a number of key improvements in the underlying elements of agentic demand stewardship. These include 60 to 90% decreases in top of funnel customer acquisition costs, that is CAC, 20 to 30% increases in prospect to opportunity conversion rates, 90%+ conversion rates for active leads to opportunities, and 25 to 40% increases in average deal size.",
+          "start_ms": 945067,
+          "end_ms": 1092507,
+          "start_seconds": 945,
+          "end_seconds": 1093,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-adam-needles-casey-cheshire?t=945"
+        }
+      ]
+    },
+    {
+      "anchor": "q7",
+      "question": "How does Agentic buyer qualification replace forms, MQLs and lead scoring in an enterprise demand engine?",
+      "question_group": "Agentic Buyer Qualification",
+      "is_lead": false,
+      "speaker_id": "adam-needles",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1093,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "The typical goal of legacy demand generation is to generate a quote lead, which often is generated from a form fill as someone downloads content or requests a product demo. The challenge is that a given lead still would need to be followed up on by a marketing or sales team member, often with significant conversion lapse between the point where a buyer becomes a lead. And when a team member attempts to reach out to the lead. The contrast of this with agentic demand is a scenario where the agentic demand engine is orchestrating interaction with a buying group and is fully engaged with that buying group up until the point where a seller is involved. And so in that model, what we're seeing is the MQL going away, the concept of a lead going away, And this new concept of a sales handoff. And a sales handoff is basically that the agentic apparatus is driving all of the two-way dialogue up until the point where it actually books a meeting with the seller, or it sets the seller up with a direct chat with the buyer, with members of the buying group. And so it is a seamless interaction, it's a seamless orchestration, And it fundamentally drives sales and marketing alignment to a whole new level where they're actually working as one demand engine, as one demand funnel, as one go-to-market organization.",
+          "start_ms": 1101434,
+          "end_ms": 1191005,
+          "start_seconds": 1101,
+          "end_seconds": 1192,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-adam-needles-casey-cheshire?t=1101"
+        }
+      ]
+    },
+    {
+      "anchor": "q8",
+      "question": "What is demand experience stewardship and how does an agentic handoff to sales increase pipeline conversion?",
+      "question_group": "Demand Experience Stewardship",
+      "is_lead": false,
+      "speaker_id": "adam-needles",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1191,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Demand experience stewardship is really about making sure across agentic engagement and qualification interactions, that we're optimizing the demand experience for individual buyers and for buying group stakeholders. This means ensuring each interaction is right place, right time, that it's on brand, and that it's as value added as possible. This also means ensuring there's no gap in the journey of these buyers and stakeholders, and no gaps in their information needs across channels. And that we're fully optimizing the conditioning of prospects up until the point where we're affecting a live handoff to a sales team member, which also should be a smooth experience. When we optimize demand experience, we optimize the position for the seller because the seller is no longer picking up a lead and trying to find out about that contact and their company and dig in. Instead, the seller is just playing a role in what's already been an orchestration and a dialogue with the brand, and they're picking up that buyer at the point in the journey where it makes sense to do so, and they're just taking it forward. And now it's a seamless interaction, and that ideally, as many sales handoffs as are effective, that a very, very high percentage of those sales handoffs that are delivered to sellers do in fact convert into pipelines and opportunities.",
+          "start_ms": 1201580,
+          "end_ms": 1292847,
+          "start_seconds": 1201,
+          "end_seconds": 1293,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-adam-needles-casey-cheshire?t=1201"
+        }
+      ]
+    },
+    {
+      "anchor": "q9",
+      "question": "How does the ANNUITAS Synapse Demand Platform use AEO, MCP, and a content context layer to help AI agents represent your brand accurately?",
+      "question_group": "Synapse Platform and AEO",
+      "is_lead": false,
+      "speaker_id": "adam-needles",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1293,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "ANNUITAS has been developing a base of software that enables demand content, context, and intelligence for the perpetual demand engines that we've been deploying for clients for a decade plus. In the last 2 years, we've translated the software into an agentic context capability, and it solves what is fundamentally one of the biggest problems, in particular for on-site AISDR deployments that companies are doing today. In many cases, the problem with AISDR deployments is that a company buys technology from firms like Qualified, OneMind, Autonum. They point them to their website. They give them a couple of demographic questions that they need to ask in order to set up a meeting, like email, company name. And then they just allow the agent to go to town. And the problem is that agent on site does incrementally help conversion, but it's fundamentally hindered in adding a whole nother level of personalization and buying journey support and stewardship. So many organizations have invested significant time and energy trying to understand the differential personas in their buying group. the differential stages of the journey and developing content for that. Our Synapse Demand platform takes the context of your, what we call, conversation tracks, Differential personas across differential buying stages and looks at your content model. It then actually takes that model and crawls your site, but then also all the other places that content exists. So think about your field marketing team, did a webinar and it's on YouTube or Vimeo or it's on somebody else's site. We take all of the content, we bring it together in a meta context layer. We bring in the insight that aligns each and every content piece to different buying stages, differential personas, and we then interface with on-site and off-site agents, meaning it could be supporting your on-site agent like a Qualifid, a OneMind, an Autonom. It could then be interfacing through an MCP with an offsite agent, and it then basically brings this critical context layer to go, hey, somebody's asking questions at a certain stage with a certain persona. Instead of that agent just, reading off content directly from the website with no context, it instead zeroes in on specific questions to understand the context. And to then deliver the exact piece of content from your content model that meets that persona, meets that stage in that moment. This is a an exponential improvement and leapfrog in adding value to these conversations because now that agent, that demand agent on your site is able to not just regurgitate your website, but actually add value. by knowing where a buyer is and making sure they're getting the right place, right time content for their persona and their buying stage.",
+          "start_ms": 1306024,
+          "end_ms": 1513553,
+          "start_seconds": 1306,
+          "end_seconds": 1514,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-adam-needles-casey-cheshire?t=1306"
+        }
+      ]
+    },
+    {
+      "anchor": "q10",
+      "question": "What should an enterprise CEO or P and L leader ask before moving from tactical AI to a strategic demand engine?",
+      "question_group": "CEO Diagnostic Questions",
+      "is_lead": false,
+      "speaker_id": "adam-needles",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1514,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "The first step in making the shift from tactical to a strategic approach in demand generation is to zero in on the nature of the challenges and opportunities facing your company's current demand generation approach. So we have identified 5 questions as a CEO, as a P and L leader, you can ask to better understand where to invest the next demand generation dollar that you have. Question number 1, where is our demand generation most constrained today? Is it a fundamental market positioning issue, a demand capability issue, or is it both? Number 2, are we focused enough on creating demand, or are we mostly investing to capture and accelerate demand that already exists? Number 3, is our GTM system built outside in around an understanding of how our buyers actually buy, or inside out around our campaigns, channels, funnel, product, and organization today? Question number 4: Are our current deployments of generative and agentic AI technology for demand generation and for go-to-market creating measurable leverage, i.e., better decisions, personalized buying experiences, improved conversion economics, or just driving more activity? And then finally, can we see demand building or weakening before it shows up in pipeline and bookings? And can we demonstrate what it is what is actually driving incremental growth. Equipped with these insights on the state of your demand generation today, these questions should help you really zero in on what needs to be done and how your company can crawl, walk, and run towards a more mature agentic demand generation engine.",
+          "start_ms": 1524263,
+          "end_ms": 1628967,
+          "start_seconds": 1524,
+          "end_seconds": 1629,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-adam-needles-casey-cheshire?t=1524"
+        }
+      ]
+    },
+    {
+      "anchor": "q11",
+      "question": "If someone listening wants to learn more or wants to explore working with you and ANNUITAS, where should they go?",
+      "question_group": "Connect",
+      "is_lead": false,
+      "speaker_id": "adam-needles",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1629,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "ANNUITAS provides so much POV on approach to a strategic agentic demand generation engine and on how to take a phased approach in moving your company towards a more sophisticated approach to agentic demand generation, you can go to our website, annuitas.com. There's a tremendous amount of information there. There's a whole section on agentic demand strategy. There's a whole agentic demand FAQ, and we have a number of pieces that dig into critical topics. Like why a tactical inside-out approach to agentic demand generation is killing your revenue results and ROI, and how you can engineer a modern agentic demand generation. All these topics are addressed on the site. There's a lot of great content, and I encourage you to go check it out.",
+          "start_ms": 1635996,
+          "end_ms": 1684925,
+          "start_seconds": 1635,
+          "end_seconds": 1685,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-adam-needles-casey-cheshire?t=1635"
+        }
+      ]
+    }
+  ],
+  "show": {
+    "feed_id": "cited-conversations",
+    "slug": "cited-conversations",
+    "name": "Cited Conversations",
+    "page_url": "https://citedconversations.com/shows/cited-conversations/"
+  }
+}

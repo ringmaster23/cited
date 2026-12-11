@@ -132,5 +132,9 @@
 /episodes/what-is-ai-chatbot-advertising-* /answers/what-is-ai-chatbot-advertising/ 301
 /what-is-ai-chatbot-advertising-* /answers/what-is-ai-chatbot-advertising/ 301
 
+# Episode 009 — How Do Enterprises Move From Random Acts of Tactical AI to a Demand Engine? (added by cited-episode-publish)
+/episodes/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-* /answers/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines/ 301
+/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines-* /answers/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines/ 301
+
 # ── Favicon ────────────────────────────────────────────────────────────────────────
 # /favicon.ico redirect removed — real favicon.ico now served as static file

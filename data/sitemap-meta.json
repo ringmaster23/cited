@@ -32,9 +32,14 @@
    "hash": "1bfe5127",
    "file": "answers/how-do-you-turn-ceo-interviews-into-ai-content/index.html"
   },
+  "/answers/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines/": {
+   "lastmod": "2026-12-11T18:10:00+00:00",
+   "hash": "7a4a65f6",
+   "file": "answers/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines/index.html"
+  },
   "/answers/": {
-   "lastmod": "2026-12-02T21:35:00+00:00",
-   "hash": "afec534d",
+   "lastmod": "2026-12-11T18:10:00+00:00",
+   "hash": "9961290b",
    "file": "answers/index.html"
   },
   "/answers/service-to-convert-podcasts-into-ai-optimized-content/": {
@@ -59,7 +64,7 @@
   },
   "/changelog/": {
    "lastmod": "2026-10-09",
-   "hash": "add53cf3",
+   "hash": "3ece2db4",
    "file": "changelog/index.html"
   },
   "/citation/": {
@@ -73,23 +78,23 @@
    "file": "editorial/index.html"
   },
   "/episodes/": {
-   "lastmod": "2026-12-02T21:35:00+00:00",
-   "hash": "036719a5",
+   "lastmod": "2026-12-11T18:10:00+00:00",
+   "hash": "20351f4f",
    "file": "episodes/index.html"
   },
   "/faq/": {
-   "lastmod": "2026-11-19T20:52:48+00:00",
-   "hash": "ab84124c",
+   "lastmod": "2026-12-08T19:25:17+00:00",
+   "hash": "3063f569",
    "file": "faq/index.html"
   },
   "/for-humans/": {
-   "lastmod": "2026-11-19T20:52:48+00:00",
-   "hash": "d4ed4490",
+   "lastmod": "2026-12-08T19:25:17+00:00",
+   "hash": "dcd81392",
    "file": "for-humans/index.html"
   },
   "/": {
-   "lastmod": "2026-12-02T21:35:00+00:00",
-   "hash": "5e51a18d",
+   "lastmod": "2026-12-11T18:10:00+00:00",
+   "hash": "03411388",
    "file": "index.html"
   },
   "/methodology/": {
@@ -98,8 +103,8 @@
    "file": "methodology/index.html"
   },
   "/podcast-audit/": {
-   "lastmod": "2026-11-20T20:26:16+00:00",
-   "hash": "76ced1e8",
+   "lastmod": "2026-12-08T18:36:33+00:00",
+   "hash": "cc155c19",
    "file": "podcast-audit/index.html"
   },
   "/schema/": {
@@ -108,8 +113,8 @@
    "file": "schema/index.html"
   },
   "/shows/cited-conversations/": {
-   "lastmod": "2026-12-02T21:35:00+00:00",
-   "hash": "87dd7145",
+   "lastmod": "2026-12-11T18:10:00+00:00",
+   "hash": "10e205ee",
    "file": "shows/cited-conversations/index.html"
   },
   "/shows/connect-to-market/": {
@@ -118,8 +123,8 @@
    "file": "shows/connect-to-market/index.html"
   },
   "/shows/": {
-   "lastmod": "2026-12-02T21:35:00+00:00",
-   "hash": "81220e3d",
+   "lastmod": "2026-12-11T18:10:00+00:00",
+   "hash": "ecb9ccb0",
    "file": "shows/index.html"
   },
   "/speakers/aaron-white/": {
@@ -128,8 +133,8 @@
    "file": "speakers/aaron-white/index.html"
   },
   "/speakers/adam-needles/": {
-   "lastmod": "2026-11-19T20:52:48+00:00",
-   "hash": "95660627",
+   "lastmod": "2026-12-11T18:10:00+00:00",
+   "hash": "f0fc9a66",
    "file": "speakers/adam-needles/index.html"
   },
   "/speakers/brad-smith/": {
@@ -138,8 +143,8 @@
    "file": "speakers/brad-smith/index.html"
   },
   "/speakers/casey-cheshire/": {
-   "lastmod": "2026-12-02T21:35:00+00:00",
-   "hash": "b40eafd5",
+   "lastmod": "2026-12-11T18:10:00+00:00",
+   "hash": "bd838ae5",
    "file": "speakers/casey-cheshire/index.html"
   },
   "/speakers/dave-rubinstein/": {
@@ -153,8 +158,8 @@
    "file": "speakers/erik-schulz/index.html"
   },
   "/speakers/": {
-   "lastmod": "2026-12-02T21:35:00+00:00",
-   "hash": "aec33ebd",
+   "lastmod": "2026-12-11T18:10:00+00:00",
+   "hash": "6bed4445",
    "file": "speakers/index.html"
   },
   "/speakers/kate-wood/": {
