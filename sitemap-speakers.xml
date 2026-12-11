@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://citedconversations.com/speakers/</loc>
-    <lastmod>2026-12-11T18:10:00+00:00</lastmod>
+    <lastmod>2026-12-11T19:30:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://citedconversations.com/speakers/aaron-white/</loc>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://citedconversations.com/speakers/casey-cheshire/</loc>
-    <lastmod>2026-12-11T18:10:00+00:00</lastmod>
+    <lastmod>2026-12-11T19:30:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://citedconversations.com/speakers/dave-rubinstein/</loc>
@@ -39,6 +39,10 @@
   <url>
     <loc>https://citedconversations.com/speakers/paul-siegel/</loc>
     <lastmod>2026-11-19T20:52:48+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://citedconversations.com/speakers/randy-brasche/</loc>
+    <lastmod>2026-12-11T19:30:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://citedconversations.com/speakers/simon-wilhelm/</loc>

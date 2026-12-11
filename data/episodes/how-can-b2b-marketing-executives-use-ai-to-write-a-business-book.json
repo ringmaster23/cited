@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "generated_by": "cited-episode-publish",
+  "generated_at": "2026-12-11T19:30:00.000Z",
+  "source": "Cited Conversations — Database (Google Sheet)",
+  "episode": {
+    "episode_id": "cited-conversations/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book-randy-brasche-casey-cheshire",
+    "number": 10,
+    "title": "How Can B2B Marketing Executives Use AI to Write a Business Book?",
+    "page_slug": "how-can-b2b-marketing-executives-use-ai-to-write-a-business-book",
+    "page_url": "https://citedconversations.com/answers/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book/",
+    "episode_url": "https://podcast.citedconversations.com/episodes/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book-randy-brasche-casey-cheshire",
+    "audio_url": "https://media.transistor.fm/c5cb8f4b/f2525090.mp3",
+    "published_at": "2026-12-09T14:45:20.000Z",
+    "duration_seconds": 1234,
+    "description": "Casey Cheshire (Founder & CEO, Ringmaster) talks with Randy Brasche (Chief Revenue Officer, Spot On Political Ads and Analytics) on Cited Conversations, Episode 10. 10 recorded answers, each linked to the moment it was said.",
+    "disclosure": "Cited Conversations is published by Ringmaster. Casey Cheshire, Ringmaster’s Founder & CEO, hosts this conversation. Randy Brasche has no commercial relationship with Ringmaster and was not paid for this conversation. This page is a recorded expert conversation, not an independent ranking or endorsement of any service. The answers below are Randy Brasche’s recorded statements, each linked to its source timestamp."
+  },
+  "approval": {
+    "reviewer": "Casey Cheshire",
+    "decided_at": "2026-12-11T19:30:00.000Z"
+  },
+  "split": {
+    "conversation_type": "Split",
+    "page": 1,
+    "pages": 2,
+    "companions": [
+      {
+        "title": "How Can B2B Companies Use Podcasting to Build AI Visibility?",
+        "page_url": "https://citedconversations.com/answers/how-can-b2b-companies-use-podcasting-to-build-ai-visibility/"
+      }
+    ]
+  },
+  "speakers": [
+    {
+      "speaker_id": "casey-cheshire",
+      "name": "Casey Cheshire",
+      "title": "Founder & CEO",
+      "company": "Ringmaster",
+      "role": "host",
+      "relationship_to_ringmaster": "Founder & CEO of Ringmaster, the publisher of Cited Conversations",
+      "disclosure_wording": "Ep 1 page: \"Cited Conversations is published by Ringmaster. Casey Cheshire, Ringmaster’s Founder & CEO, is the guest expert in this conversation.\" Ep 2 page: \"Cited Conversations is published by Ringmaster. Casey Cheshire, Ringmaster’s Founder & CEO, hosts this conversation.\"",
+      "same_as": [
+        "https://linkedin.com/in/caseycheshire",
+        "https://ringmaster.com"
+      ],
+      "page_url": "https://citedconversations.com/speakers/casey-cheshire/"
+    },
+    {
+      "speaker_id": "randy-brasche",
+      "name": "Randy Brasche",
+      "title": "Chief Revenue Officer",
+      "company": "Spot On Political Ads and Analytics",
+      "role": "guest expert",
+      "relationship_to_ringmaster": "None (no commercial relationship stated on the recording)",
+      "disclosure_wording": "Randy Brasche has no commercial relationship with Ringmaster and was not paid for this conversation. This page is a recorded expert conversation, not an independent ranking or endorsement of any service.",
+      "same_as": [
+        "https://linkedin.com/in/rbrasche"
+      ],
+      "page_url": "https://citedconversations.com/speakers/randy-brasche/"
+    }
+  ],
+  "answers": [
+    {
+      "anchor": "q1",
+      "question": "Why should B2B marketing executives use AI to help write a business book?",
+      "question_group": "Why and How Executives Use AI to Write a Book",
+      "is_lead": false,
+      "speaker_id": "randy-brasche",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 194,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Seasoned B2B marketing executives with accomplished track records have many unique and powerful experiences to share with peers and colleagues. In our current environment of rapid change fueled by AI, digital technologies, and evolving buying behavior, B2B marketers are very hungry for actionable knowledge they can immediately incorporate in their day-to-day. Day-to-day jobs. But given the fast pace of change, aspiring executive authors must balance two concurrent challenges: one, efficiently writing a B2B marketing book while ensuring the currency and relevance of its content over time. AI can be a powerful accelerator in helping authors balance these two challenges by streamlining the writing process from ideation and research to drafting, editing, and ultimately preparing the final manuscript for publication. However, AI doesn't replace the expertise, original thinking, and judgment that make a business book valuable in the first place.",
+          "start_ms": 201510,
+          "end_ms": 253295,
+          "start_seconds": 201,
+          "end_seconds": 254,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book-randy-brasche-casey-cheshire?t=201"
+        }
+      ]
+    },
+    {
+      "anchor": "q2",
+      "question": "How can B2B marketing executives use AI to write a business book without sacrificing original thinking or authenticity?",
+      "question_group": "Why and How Executives Use AI to Write a Book",
+      "is_lead": true,
+      "speaker_id": "randy-brasche",
+      "label": "Filler Removed",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 256,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "The early stage of book writing process is where the old adage, putting pen to paper, is so important. Stories have always been part of our human existence. Based upon lived or shared experiences. At its core, compelling B2B marketing books start with these stories woven into a central thesis. AI can generate stories, ideas, and narratives, but it cannot supply an author's actual lived experiences, firsthand authority, or personal perspective. Those are the ingredients that make a business book distinctive and credible. Once a solid human narrative foundation or thesis, is established, AI can play a critical role in scaling and accelerating the various ideation, writing, research, editing, and publishing processes. The key is ensuring that AI enhances the author's original thinking rather than replacing it.",
+          "start_ms": 264248,
+          "end_ms": 312816,
+          "start_seconds": 264,
+          "end_seconds": 313,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book-randy-brasche-casey-cheshire?t=264"
+        }
+      ]
+    },
+    {
+      "anchor": "q3",
+      "question": "What is the difference between using AI as a ghostwriter, a writing assistant, and a co-editor?",
+      "question_group": "AI's Role: Ghostwriter, Assistant, or Co-Editor",
+      "is_lead": false,
+      "speaker_id": "randy-brasche",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 313,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "AI is a powerful tool that can support a range of activities across the book writing spectrum. From generating substantial portions of a manuscript to simply proofreading individual chapters. Each approach offers different benefits and trade-offs, particularly regarding efficiency, creative control, and authenticity. Let's explore 3 common approaches. Number 1, AI as a ghostwriter. In this model, the author delegates most of the initial manuscript drafting to AI, often providing a thesis, outline, research materials, and general direction. While this approach can significantly accelerate production, it also creates a greater risk of generic writing, factual inaccuracies, and a diluted voice. The author remains responsible for reviewing, verifying, and taking ownership of the final manuscript. AI is a writing assistant. Here, the author takes a more active role in shaping the content by developing detailed outlines, frameworks, personal stories, and interview strategies. AI can help brainstorm, draft sections, restructure arguments, or refine existing copy under the author's direction. The author maintains control over the narrative while balancing efficiency with authenticity. And number 3, AI as a co-editor. In this relationship, the author retains primary responsibility for the manuscript's ideas, narrative, and original writing. AI serves as an editorial partner, helping improve structure, clarity, conciseness, consistency, and impact. It can also flag potential factual issues for verification. The author's voice remains prominent, although the process may require more hands-on effort than AI-led drafting. These aren't rigid categories, and authors may move between approaches during different stages of production. For Some Assembly Required, I increasingly found that AI delivered the greatest value when it supported my thinking and editing rather than attempting to replace my voice.",
+          "start_ms": 320009,
+          "end_ms": 428622,
+          "start_seconds": 320,
+          "end_seconds": 429,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book-randy-brasche-casey-cheshire?t=320"
+        }
+      ]
+    },
+    {
+      "anchor": "q4",
+      "question": "What tasks should authors delegate to AI? And which parts of the writing process should remain human-led?",
+      "question_group": "AI's Role: Ghostwriter, Assistant, or Co-Editor",
+      "is_lead": false,
+      "speaker_id": "randy-brasche",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 429,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "There are several valid ways to leverage AI throughout the book writing process, but each involves different trade-offs and responsibilities. The desired approach depends upon the author's objectives. Does the book need to be published within a short timeframe to align with changing market dynamics? Will its concepts endure a longer shelf life and require a distinctive authoritative voice? Is the book research-intensive, requiring greater emphasis on factual analysis and narrative nuance? Regardless of the approach, authors should retain responsibility for the book's central thesis, original thought, personal stories, editorial judgment, and factual integrity. AI is particularly valuable for research synthesis, organizing information, identifying gaps, improving structure, and refining language. For first-time authors, I recommend playing a more dominant role in the early stages of manuscript development. And leveraging AI primarily as a writing assistant and co-editor. Specifically, developing a manuscript from scratch and experiencing the trials and tribulations firsthand can accelerate the book writing curve while helping authors identify where AI adds the most value. My first 3 books published in the For Dummies series over the past 2 decades provided that foundation, and it gave me a firsthand appreciation for how dramatically AI is transforming the writing and publishing process. Personally, I'm glad that Some Assembly Required evolved over approximately 3 years, including roughly 2 years of intensive manuscript development. During that time, I learned how to find my authentic voice, understand the production process, and create a manuscript that made me proud, one that I could defend under scrutiny.",
+          "start_ms": 437140,
+          "end_ms": 531286,
+          "start_seconds": 437,
+          "end_seconds": 532,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book-randy-brasche-casey-cheshire?t=437"
+        }
+      ]
+    },
+    {
+      "anchor": "q5",
+      "question": "What are the biggest mistakes B2B marketing executives make when using AI to develop a book idea?",
+      "question_group": "Avoiding AI Mistakes in Book Development",
+      "is_lead": false,
+      "speaker_id": "randy-brasche",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 531,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "What are the biggest mistakes aspiring authors make is allowing AI to substitute for their own thinking during the early ideation phase. AI can be an excellent brainstorming partner, helping authors challenge assumptions, explore alternative concepts, and identify gaps in existing business literature. However, relying on AI to create an entire thesis without grounding it in the author's expertise, convictions, or lived experiences can create downstream challenges. These challenges may manifest as a lack of inspiration, difficulty developing compelling stories, slow manuscript momentum, or even writer's block. Most importantly, without personal passion and conviction built into the ideation phase, a book risks losing the raw authenticity that helps readers connect with the material and remember its key concepts. My recommendation is to begin with the author's own experiences, observations, and point of view. Then use AI to pressure test the thesis, explore competing perspectives, and strengthen the argument. AI should challenge and sharpen the author's ideas, not manufacture the expertise behind them.",
+          "start_ms": 538610,
+          "end_ms": 603968,
+          "start_seconds": 538,
+          "end_seconds": 604,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book-randy-brasche-casey-cheshire?t=538"
+        }
+      ]
+    },
+    {
+      "anchor": "q6",
+      "question": "How can AI analyze executive interviews and research transcripts to identify recurring themes, contradictions, and unexpected insights?",
+      "question_group": "Using AI on Interviews and Research",
+      "is_lead": false,
+      "speaker_id": "randy-brasche",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 604,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "AI helps business authors analyze large collections of executive interviews by identifying recurring themes, contradictory viewpoints, and overlooked insights that would be difficult and time-consuming to uncover through manual review alone. My book, Some Assembly Required, was based upon more than 50 executive interviews that produced 1,357 pages of transcripts. While I always summarized each interview immediately upon completion to capture key quotations and concepts, that process inevitably missed some golden nuggets. At the same time, common threads, contrarian opinions, and big ideas were often hiding within these transcripts, all waiting to be unlocked. Many experienced authors utilize a team of editors and researchers to support this process. Unfortunately, first-time authors often don't have that luxury. AI helps scale the research process by synthesizing transcripts, identifying common themes, comparing perspectives, and highlighting contradictions across interviews. Also surface relevant passages for the author to revisit. and verify against the original recordings or transcripts. For example, analyzing my interview library helped uncover 3 important themes that became central to the book's development and influenced its chapter structure. The real value wasn't saving time. AI helped me recognize connections across interviews that I might have otherwise overlooked.",
+          "start_ms": 614625,
+          "end_ms": 691708,
+          "start_seconds": 614,
+          "end_seconds": 692,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book-randy-brasche-casey-cheshire?t=614"
+        }
+      ]
+    },
+    {
+      "anchor": "q7",
+      "question": "How can authors use AI to develop better interview questions and uncover original stories from industry experts?",
+      "question_group": "Using AI on Interviews and Research",
+      "is_lead": false,
+      "speaker_id": "randy-brasche",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 692,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Interviews, whether quoted directly or used for background, can be especially valuable when developing a research-driven business plan. During an interview, authors have an opportunity to probe, investigate, challenge assumptions, and validate emerging ideas. More importantly, interviews can reveal firsthand experiences and perspectives that aren't available in existing published research. Limited interview time must be used wisely, though. AI can significantly improve interview preparation by helping authors research their subjects, identify pointed questions, surface previous public statements, and explore areas where interviewers' experience might challenge or strengthen the book's central thesis. As the manuscript takes shape, AI can also help refine future questions to address emerging themes, research gaps, and unanswered questions. However, AI-generated background information and attributed statements should always be checked against reliable sources. AI can help prepare the research, but it cannot independently guarantee the accuracy or integrity of an interview. Ultimately, the author must lead the conversation, ask thoughtful follow-up questions, and recognize when an unexpected answer deserves a deeper exploration.",
+          "start_ms": 700851,
+          "end_ms": 772087,
+          "start_seconds": 700,
+          "end_seconds": 773,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book-randy-brasche-casey-cheshire?t=700"
+        }
+      ]
+    },
+    {
+      "anchor": "q8",
+      "question": "How should business authors verify AI-generated research, statistics, quotations, and citations before including them in a published book?",
+      "question_group": "Verifying AI-Generated Research and Citations",
+      "is_lead": false,
+      "speaker_id": "randy-brasche",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 772,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Writing a book is a monumental undertaking involving multiple moving parts, and even the most diligent authors are prone to error. Beyond typos, mistakes can occur across quotations, citations, and qualitative and quantitative research. Left unaddressed, these errors or omissions can undermine a book's credibility and ultimately the author's reputation. AI can be particularly valuable during the research interview stages by helping identify potential inconsistency, unsupported claims, missing citations, and quotations that require further verification. For example, AI can compare a quotation against an uploaded interview transcript, flag statistics that lack attribution, and identify places where factual claims require additional sourcing. However, AI should never be treated as the final authority for fact-checking. AI systems can misinterpret quote material, quote source material, fabricate citations, incorrectly attribute quotations, or present outdated information with unwarranted confidence. Authors should verify quotations against original transcripts or recordings, confirm statistics using primary sources whenever possible, and ensure that research findings are represented accurately and in context. In my experience, AI is an excellent research assistant and editorial reviewer, but the author must remain the final fact checker.",
+          "start_ms": 781801,
+          "end_ms": 862101,
+          "start_seconds": 781,
+          "end_seconds": 863,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book-randy-brasche-casey-cheshire?t=781"
+        }
+      ]
+    },
+    {
+      "anchor": "q9",
+      "question": "Why are personal experiences, failures, and emotional storytelling increasingly important in an era of AI-generated business content?",
+      "question_group": "Why Personal Storytelling Still Matters",
+      "is_lead": false,
+      "speaker_id": "randy-brasche",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 862,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "Personal experiences, failures, and emotional storytelling help business authors create an authentic human connection with readers, something that can be especially valuable as AI makes polished generic business content easier to produce. In my book, Some Assembly Required, I begin the introduction with a personal story about passing a kidney stone in a hospital emergency room and feeling relieved that I didn't have to attend a pipeline and revenue review meeting. Some colleagues questioned the wisdom of including this story and whether this admission put me in an unfavorable light as an experienced CMO. But vulnerability was precisely the point. Many B2B marketers will recognize the anxiety of a high-pressure pipeline review, particularly when the conversation focuses on why marketing isn't producing enough leads or revenue. By sharing an uncomfortable and admittedly humorous personal experience, I wanted to create an immediate connection with readers who had faced similar pressures. Stories about the good, bad, and the ugly help distinguish an author's perspective from the growing volume of commoditized business content. AI can help improve the structure and readability of these stories, but the emotional truth, vulnerability, and personal perspective must come from the author. For me, that's the one most important lesson from writing Some Assembly Required. AI can make you a more efficient writer, but your humanity is what makes the writing worth reading.",
+          "start_ms": 871571,
+          "end_ms": 952702,
+          "start_seconds": 871,
+          "end_seconds": 953,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book-randy-brasche-casey-cheshire?t=871"
+        }
+      ]
+    },
+    {
+      "anchor": "q10",
+      "question": "If someone listening wants to learn more about you or working with you, where should they go?",
+      "question_group": "Where to Find Randy Brasche",
+      "is_lead": false,
+      "speaker_id": "randy-brasche",
+      "label": "Verbatim",
+      "editors_note": null,
+      "heading_note": null,
+      "heading_source": "asked",
+      "asked_at_seconds": 1179,
+      "asked_by": "casey-cheshire",
+      "question_as_asked": null,
+      "passages": [
+        {
+          "passage": 1,
+          "text": "You can read my book, Some Assembly Required, by downloading it on Amazon. You can visit my website at www.adaptiveb2b.com, or you can email me at randybrasche@gmail.com, spelled R-A-N-D-Y-B-R-A-S-C-H-E at gmail.com.",
+          "start_ms": 1185640,
+          "end_ms": 1203514,
+          "start_seconds": 1185,
+          "end_seconds": 1204,
+          "play_url": "https://podcast.citedconversations.com/episodes/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book-randy-brasche-casey-cheshire?t=1185"
+        }
+      ]
+    }
+  ],
+  "show": {
+    "feed_id": "cited-conversations",
+    "slug": "cited-conversations",
+    "name": "Cited Conversations",
+    "page_url": "https://citedconversations.com/shows/cited-conversations/"
+  }
+}

@@ -8,8 +8,24 @@
     <copyright>Cited Conversations / Ringmaster</copyright>
     <atom:link href="https://citedconversations.com/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://citedconversations.com/sitemap.xml" rel="related" type="application/xml" title="Sitemap index"/>
-    <lastBuildDate>Fri, 11 Dec 2026 18:10:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:30:00 +0000</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
+
+    <item>
+      <title>How Can B2B Companies Use Podcasting to Build AI Visibility?</title>
+      <link>https://citedconversations.com/answers/how-can-b2b-companies-use-podcasting-to-build-ai-visibility/</link>
+      <description>Randy Brasche (Chief Revenue Officer, Spot On Political Ads and Analytics) talks with Casey Cheshire (Founder &amp; CEO, Ringmaster) on Cited Conversations, Episode 10. 6 recorded answers, each linked to the moment it was said. Source: Episode 010.</description>
+      <pubDate>Wed, 09 Dec 2026 14:45:20 +0000</pubDate>
+      <guid isPermaLink="true">https://citedconversations.com/answers/how-can-b2b-companies-use-podcasting-to-build-ai-visibility/</guid>
+    </item>
+
+    <item>
+      <title>How Can B2B Marketing Executives Use AI to Write a Business Book?</title>
+      <link>https://citedconversations.com/answers/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book/</link>
+      <description>Casey Cheshire (Founder &amp; CEO, Ringmaster) talks with Randy Brasche (Chief Revenue Officer, Spot On Political Ads and Analytics) on Cited Conversations, Episode 10. 10 recorded answers, each linked to the moment it was said. Source: Episode 010.</description>
+      <pubDate>Wed, 09 Dec 2026 14:45:20 +0000</pubDate>
+      <guid isPermaLink="true">https://citedconversations.com/answers/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book/</guid>
+    </item>
 
     <item>
       <title>How Do Enterprises Move From Random Acts of Tactical AI to a Demand Engine?</title>

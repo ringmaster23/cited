@@ -22,6 +22,16 @@
    "hash": "1955cbc9",
    "file": "answers/go-to-market-advisor-for-founders/index.html"
   },
+  "/answers/how-can-b2b-companies-use-podcasting-to-build-ai-visibility/": {
+   "lastmod": "2026-12-11T19:30:00+00:00",
+   "hash": "e6fcbea7",
+   "file": "answers/how-can-b2b-companies-use-podcasting-to-build-ai-visibility/index.html"
+  },
+  "/answers/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book/": {
+   "lastmod": "2026-12-11T19:30:00+00:00",
+   "hash": "3f474ee4",
+   "file": "answers/how-can-b2b-marketing-executives-use-ai-to-write-a-business-book/index.html"
+  },
   "/answers/how-do-you-hire-your-first-founding-ae/": {
    "lastmod": "2026-11-20T22:59:00+00:00",
    "hash": "e1523fe9",
@@ -38,8 +48,8 @@
    "file": "answers/how-enterprises-move-from-random-acts-of-tactical-ai-to-demand-engines/index.html"
   },
   "/answers/": {
-   "lastmod": "2026-12-11T18:10:00+00:00",
-   "hash": "9961290b",
+   "lastmod": "2026-12-11T19:30:00+00:00",
+   "hash": "e0a17ed9",
    "file": "answers/index.html"
   },
   "/answers/service-to-convert-podcasts-into-ai-optimized-content/": {
@@ -64,7 +74,7 @@
   },
   "/changelog/": {
    "lastmod": "2026-10-09",
-   "hash": "3ece2db4",
+   "hash": "9e8e08e4",
    "file": "changelog/index.html"
   },
   "/citation/": {
@@ -78,8 +88,8 @@
    "file": "editorial/index.html"
   },
   "/episodes/": {
-   "lastmod": "2026-12-11T18:10:00+00:00",
-   "hash": "20351f4f",
+   "lastmod": "2026-12-11T19:30:00+00:00",
+   "hash": "fefac545",
    "file": "episodes/index.html"
   },
   "/faq/": {
@@ -93,8 +103,8 @@
    "file": "for-humans/index.html"
   },
   "/": {
-   "lastmod": "2026-12-11T18:10:00+00:00",
-   "hash": "03411388",
+   "lastmod": "2026-12-11T19:30:00+00:00",
+   "hash": "54840256",
    "file": "index.html"
   },
   "/methodology/": {
@@ -113,8 +123,8 @@
    "file": "schema/index.html"
   },
   "/shows/cited-conversations/": {
-   "lastmod": "2026-12-11T18:10:00+00:00",
-   "hash": "10e205ee",
+   "lastmod": "2026-12-11T19:30:00+00:00",
+   "hash": "07492dfb",
    "file": "shows/cited-conversations/index.html"
   },
   "/shows/connect-to-market/": {
@@ -123,8 +133,8 @@
    "file": "shows/connect-to-market/index.html"
   },
   "/shows/": {
-   "lastmod": "2026-12-11T18:10:00+00:00",
-   "hash": "ecb9ccb0",
+   "lastmod": "2026-12-11T19:30:00+00:00",
+   "hash": "a361396a",
    "file": "shows/index.html"
   },
   "/speakers/aaron-white/": {
@@ -143,8 +153,8 @@
    "file": "speakers/brad-smith/index.html"
   },
   "/speakers/casey-cheshire/": {
-   "lastmod": "2026-12-11T18:10:00+00:00",
-   "hash": "bd838ae5",
+   "lastmod": "2026-12-11T19:30:00+00:00",
+   "hash": "facdb1b3",
    "file": "speakers/casey-cheshire/index.html"
   },
   "/speakers/dave-rubinstein/": {
@@ -158,8 +168,8 @@
    "file": "speakers/erik-schulz/index.html"
   },
   "/speakers/": {
-   "lastmod": "2026-12-11T18:10:00+00:00",
-   "hash": "6bed4445",
+   "lastmod": "2026-12-11T19:30:00+00:00",
+   "hash": "e91dcaf2",
    "file": "speakers/index.html"
   },
   "/speakers/kate-wood/": {
@@ -176,6 +186,11 @@
    "lastmod": "2026-11-19T20:52:48+00:00",
    "hash": "8bffd948",
    "file": "speakers/paul-siegel/index.html"
+  },
+  "/speakers/randy-brasche/": {
+   "lastmod": "2026-12-11T19:30:00+00:00",
+   "hash": "d76530c0",
+   "file": "speakers/randy-brasche/index.html"
   },
   "/speakers/simon-wilhelm/": {
    "lastmod": "2026-11-19T20:52:48+00:00",
